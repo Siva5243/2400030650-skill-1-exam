@@ -1,8 +1,8 @@
-import React from "react";
-import ReactDOM from "react-dom/client";
-import UserCard from "./UserCard";
+import React from 'react'
+import UserCard from './UserCard'
+import KLUHome from './components/KLUHome'
 
-import "./index.css";
+import './index.css'
 
 function App() {
   return (
@@ -12,9 +12,10 @@ function App() {
         age={21}
         bio="A passionate learner who loves coding and design."
       />
+      {/* Render the KLU page component below */}
+      <KLUHome />
     </div>
-  );
+  )
 }
 
-const root = ReactDOM.createRoot(document.getElementById("root"));
-root.render(<App />);
+export default App
